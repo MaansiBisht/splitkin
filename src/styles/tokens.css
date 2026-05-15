@@ -1,0 +1,32 @@
+@theme {
+  --font-display: 'Fraunces', 'Iowan Old Style', 'Apple Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-display: clamp(2.5rem, 1rem + 5vw, 5rem);
+
+  --color-paper: oklch(98% 0.005 80);
+  --color-ink: oklch(20% 0.01 250);
+  --color-ink-soft: oklch(40% 0.01 250);
+  --color-rule: oklch(88% 0.005 80);
+  --color-accent: oklch(65% 0.18 40);
+  --color-accent-soft: oklch(92% 0.04 40);
+  --color-positive: oklch(45% 0.12 150);
+  --color-negative: oklch(40% 0.10 25);
+
+  --color-surface: oklch(99% 0.003 80);
+  --color-surface-2: oklch(96% 0.005 80);
+
+  --space-section: clamp(3rem, 2rem + 4vw, 6rem);
+
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --duration-slow: 380ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
